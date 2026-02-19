@@ -1,0 +1,22 @@
+<odoo>
+
+    <!-- MODULE CATEGORY -->
+    <record id="module_category_certification" model="ir.module.category">
+        <field name="name">Production Certification</field>
+        <field name="sequence">30</field>
+    </record>
+
+    <!-- GROUP USER (READ ONLY) -->
+    <record id="group_certification_user" model="res.groups">
+        <field name="name">User</field>
+        <field name="category_id" ref="teka_certification.module_category_certification"/>
+    </record>
+
+    <!-- MANAGER -->
+    <record id="group_certification_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="teka_certification.module_category_certification"/>
+        <field name="implied_ids" eval="[(4, ref('teka_certification.group_certification_user'))]"/>
+    </record>
+
+</odoo>

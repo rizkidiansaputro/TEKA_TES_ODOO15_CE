@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cert_user,cert.user,model_hr_production_certification,teka_certification.group_certification_user,1,0,0,0
+access_cert_manager,cert.manager,model_hr_production_certification,teka_certification.group_certification_manager,1,1,1,1
